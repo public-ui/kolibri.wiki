@@ -1,15 +1,15 @@
-### Beschreibung:
+### Beschreibung
 > Beschreibung des Fehlverhaltens.
 
-### Erwartetes Verhalten:
+### Erwartetes Verhalten
 
 > Wie muss das Verhalten sein, damit es fehlerfrei ist?
 
-### Schritte zur Reproduktion:
+### Schritte zur Reproduktion
 
 1. 
 
-### Technische Informationen:
+### Technische Informationen
 
 - Version: 
 - Theme: 
