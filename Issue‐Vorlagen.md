@@ -1,1 +1,0 @@
-In den folgenden Abschnitten werden die Issue-Vorlagen für die verschiedenen Arten von Tickets bereitgestellt.
