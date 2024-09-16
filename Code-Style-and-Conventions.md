@@ -6,6 +6,7 @@
 - Exceptions:
     - `px` for: `border-width`, `border-radius`, `box-shadow` (these do not scale well, and don't need to)
     - Relative units (`%`, `vw`, etc.) can be used where they make sense (e.g. layout)
+    - For line-heights, unit-less values are used (e.g. `1`, `1.2`)
 
 When defining `rem` values within KoliBri, always use the provided Sass function:
 
