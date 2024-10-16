@@ -14,4 +14,7 @@ Argumentation:
 - State-Handling muss bei FC auf Ebend der WebComponents verlagert werden.
 - Bedingte Slots funktionieren nur in SR-Comp
 
-
+Vorgehen:
+- WCs identifizieren, die wirklich in ihrere Art stateless sind
+- Alert-Ticket muss gelöst werden
+  - 
