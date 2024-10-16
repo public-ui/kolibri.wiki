@@ -22,4 +22,6 @@ Vorgehen:
 
 Abstimmung:
 - Stateless WCs sollten durch FC ersetzt werden: einstimmig
-- 
+
+Regeln:
+- Prop-Type für die FC sollte weitesgehend durch Prop* zusammengesetzt werden: https://github.com/public-ui/kolibri/blob/f89a60c8d4ed63eeb023f265f1ab92e801b4236a/packages/components/src/schema/props/label.ts#L78C13-L78C23
