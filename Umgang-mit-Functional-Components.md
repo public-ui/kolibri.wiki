@@ -29,7 +29,7 @@ Regeln:
 
 ----
 
-Protokoll vom 2024-10-21:
+## Protokoll vom 2024-10-21
 
 1. Dateibenennung: PascalCase oder wie aktuell belassen?
     - → PascalCase verwenden, auch für andere Dateitypen, die zur Component gehören (”ComponentName.scss”)
