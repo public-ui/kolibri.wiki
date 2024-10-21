@@ -1,3 +1,5 @@
+## Protokoll vom 2024-10-16
+
 Vision: Die internen WebComponents durch Functional Components ersetzen.
 
 Ziel: Performance, Robustheit
