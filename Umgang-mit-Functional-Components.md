@@ -25,3 +25,22 @@ Abstimmung:
 
 Regeln:
 - Prop-Type für die FC sollte weitesgehend durch Prop* zusammengesetzt werden: https://github.com/public-ui/kolibri/blob/f89a60c8d4ed63eeb023f265f1ab92e801b4236a/packages/components/src/schema/props/label.ts#L78C13-L78C23
+
+
+----
+
+Protokoll vom 2024-10-21:
+
+1. Dateibenennung: PascalCase oder wie aktuell belassen?
+    - → PascalCase verwenden, auch für andere Dateitypen, die zur Component gehören (”ComponentName.scss”)
+2. index.ts für exports nutzen oder Component direkt importieren?
+    - → index.ts verwenden
+3. Functional Components in getrenntem Ordner oder direkt in components ablegen?
+    - → In neuem Ordner: `src/functional-components`
+    - → Alle Unterordner in PascalCase benennen
+4. Follow-Up-Ticket wird erstellt:
+    - Bestehenden Components ebenfalls in PascalCase umbenennen (avatar/component.tsx → Avatar/AvatarWc.tsx, avatar/shadow.tsx → AvatarSc.tsx)
+    - `components/*.scss` verschieben nach `src/styles`
+    - `@deprecated` → Module nach `types` und `controllers` verschieben.
+    - `@else` → entfernen
+    - `@shared` → aufteilen nach `functional-components` und `styles`
