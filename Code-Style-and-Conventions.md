@@ -5,6 +5,7 @@
 - Generally 'rem' is used
 - Exceptions:
     - `px` for: `border-width`, `border-radius`, `box-shadow` (these do not scale well, and don't need to)
+    - `px` for media-queries
     - Relative units (`%`, `vw`, etc.) can be used where they make sense (e.g. layout)
     - For line-heights, unit-less values are used (e.g. `1`, `1.2`)
 
