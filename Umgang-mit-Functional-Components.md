@@ -34,7 +34,7 @@ Regeln:
 ## Protokoll vom 2024-10-21
 
 1. Dateibenennung: PascalCase oder wie aktuell belassen?
-    - → PascalCase verwenden, auch für andere Dateitypen, die zur Component gehören (”ComponentName.scss”)
+    - → PascalCase verwenden, ~~auch für andere Dateitypen, die zur Component gehören (”ComponentName.scss”)~~
 2. index.ts für exports nutzen oder Component direkt importieren?
     - → index.ts verwenden
 3. Functional Components in getrenntem Ordner oder direkt in components ablegen?
@@ -46,3 +46,19 @@ Regeln:
     - `@deprecated` → Module nach `types` und `controllers` verschieben.
     - `@else` → entfernen
     - `@shared` → aufteilen nach `functional-components` und `styles`
+
+Ticket: https://github.com/public-ui/kolibri/issues/6950
+
+Beispiel-Ordnerstruktur:
+
+```
+Avatar/
+├── AvatarWc.tsx
+├── AvatarController.ts
+├── readme.md
+├── AvatarSc.tsx
+├── avatar.scss
+└── test
+    ├── avatarHtml.mock.ts
+    └── avatarSnapshot.spec.tsx
+```
