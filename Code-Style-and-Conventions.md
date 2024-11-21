@@ -28,3 +28,70 @@ html {
 ```
 
 [Background reading and code samples](https://github.com/public-ui/kolibri/issues/5517#issuecomment-1936385755)
+
+
+### BEM
+
+For CSS Selectors, we follow the [BEM pattern](https://getbem.com/introduction/).
+
+When writing stylesheets, always follow the order: Block, Elements, Modifiers and utilize SCSS nesting:
+
+```scss
+.kol-mycomponent {
+  &--primary {}
+
+  &--card {}
+
+  &__close-button {
+    &--hidden-label {}
+  }
+}
+```
+
+When you need to combine modifiers, there are two approaches.  
+In the following example, we wan't a different styling for the _Close-Button-Element_ when the component itself has the _card_-Modifier:
+
+Approach 1 - Use CSS Custom Properties (✨ Preferred):
+
+```scss
+.kol-mycomponent {
+  --button-color: black;
+
+  &--card {
+    --button-color: lightgray;
+  }
+
+  &__close-button {
+    color: var(--button-color);
+  }
+}
+
+```
+
+Approach 2 - Combine selectors:
+
+```scss
+.kol-mycomponent {
+  $root: &;
+  
+  &__close-button {
+    @at-root #{$root}--card & {
+      align-self: flex-end;
+    }
+  }
+}
+```
+
+Avoid deep nesting and stick to the order (Block, Elements, Modifiers) where possible.  
+Negative example (⛔️ Avoid!):
+```scss
+.kol-mycomponent {
+  &--card {
+    .kol-mycomponent__close-button {
+        align-self: flex-end;
+      }
+  }
+}
+
+```
+
