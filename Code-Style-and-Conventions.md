@@ -92,6 +92,8 @@ Negative example (⛔️ Avoid!):
       }
   }
 }
-
 ```
+
+> [!TIP]
+> Use the [Sass Playground](https://sass-lang.com/playground/) to fiddle with tricky SCSS-Selectors.
 
