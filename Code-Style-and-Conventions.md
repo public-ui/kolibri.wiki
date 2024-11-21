@@ -34,7 +34,7 @@ html {
 
 For CSS Selectors, we follow the [BEM pattern](https://getbem.com/introduction/).
 
-When writing stylesheets, always follow the order: Block, Elements, Modifiers and utilize SCSS nesting:
+When writing stylesheets, always follow the order: **Block, Elements, Modifiers** and utilize SCSS nesting:
 
 ```scss
 .kol-mycomponent {
