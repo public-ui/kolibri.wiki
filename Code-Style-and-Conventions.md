@@ -94,6 +94,10 @@ Negative example (⛔️ Avoid!):
 }
 ```
 
+#### Exceptions
+
+Global utility classes such as `visually-hidden` may be used and don't need to follow the BEM convention.
+
 > [!TIP]
 > Use the [Sass Playground](https://sass-lang.com/playground/) to fiddle with tricky SCSS-Selectors.
 
