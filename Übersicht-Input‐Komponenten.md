@@ -17,7 +17,7 @@
 | kol&#x2011;single&#x2011;select  | `string`                       | `string \| undefined`                       | `string`                       | `string`                       | [<sup>[3]</sup>](#user-content-footnote-3) |
 | kol&#x2011;textarea              | `string`                       | `string \| undefined`                       | `string`                       | `string`                       | n/a                                        |
 
-<sup name="footnote-1">[1]</sup> Siehe auch [#7125](https://github.com/public-ui/kolibri/issues/7125  
+<sup name="footnote-1">[1]</sup> Siehe auch [#7125](https://github.com/public-ui/kolibri/issues/7125)  
 <sup name="footnote-2">[2]</sup> Unterschiedliche Types für `onInput` und `onChange`; Siehe
 auch [#6345](https://github.com/public-ui/kolibri/issues/6345)  
 <sup name="footnote-3">[3]</sup> Values sind als `string` typed, die Optionen aber als `Option<StencilUnknown>[]`
