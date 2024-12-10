@@ -1,4 +1,4 @@
-Native: https://stackblitz.com/edit/vitejs-vite-kuamr7xv
+## Ist-Zustand
 
 | Komponente                       | `_value`                       | `getValue`                                  | `onInput`                      | `onChange`                     | Bemerkungen                                |
 |----------------------------------|--------------------------------|---------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
@@ -18,6 +18,29 @@ Native: https://stackblitz.com/edit/vitejs-vite-kuamr7xv
 | kol&#x2011;select                | `Stringified<W3CInputValue[]>` | `Stringified<W3CInputValue[]> \| undefined` | `Stringified<W3CInputValue[]>` | `Stringified<W3CInputValue[]>` | n/a                                        |
 | kol&#x2011;single&#x2011;select  | `string`                       | `string \| undefined`                       | `string`                       | `string`                       | [<sup>[3]</sup>](#user-content-footnote-3) |
 | kol&#x2011;textarea              | `string`                       | `string \| undefined`                       | `string`                       | `string`                       | n/a                                        |
+
+## Soll-Zustand
+
+| Komponente                       | `_value`                       | `getValue`                                  | `onInput`                      | `onChange`                     | Bemerkungen                                |
+|----------------------------------|--------------------------------|---------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
+| kol&#x2011;button                | `Stringified<StencilUnknown>`  | `StencilUnknown`                            | n/a                            | n/a                            | n/a                                        |
+| kol&#x2011;button&#x2011;link    | `Stringified<StencilUnknown>`  | `StencilUnknown`                            | n/a                            | n/a                            | n/a                                        |
+| kol&#x2011;combobox              | `string`                       | `string`                                    | `string`                       | `string`                       | Wenn leer, ist es ein leerer String        |
+| kol&#x2011;input&#x2011;checkbox | `Stringified<StencilUnknown>`  | `StencilUnknown`                            | `StencilUnknown`               | `StencilUnknown`               | n/a                                        |
+| kol&#x2011;input&#x2011;color    | `string`                       | `string`                                    | `string`                       | `string`                       | Standardwert #000 wird genommen, wenn leer |
+| kol&#x2011;input&#x2011;date     | `Iso8601 \| Date \| null`      | `Iso8601 \| Date \| null`                   | `Date \| Iso8601`              | `Date \| Iso8601`              | n/a                                        |
+| kol&#x2011;input&#x2011;email    | `string`                       | `string \| undefined`                       | `string`                       | `string`                       | n/a                                        |
+| kol&#x2011;input&#x2011;file     | n/a                            | `FileList \| null \| undefined`             | `FileList \| null`             | `FileList \| null`             | n/a                                        |
+| kol&#x2011;input&#x2011;number   | `number \| Iso8601 \| null`    | `string \| undefined`                       | `string`                       | `string`                       | [<sup>[1]</sup>](#user-content-footnote-1) |
+| kol&#x2011;input&#x2011;password | `string`                       | `string \| undefined`                       | `string`                       | `string`                       | n/a                                        |
+| kol&#x2011;input&#x2011;radio    | `StencilUnknown`               | `StencilUnknown \| undefined`               | `string \| number`             | `string \| number`             | n/a                                        |
+| kol&#x2011;input&#x2011;range    | `number`                       | `number \| undefined`                       | `string`                       | `number`                       | [<sup>[2]</sup>](#user-content-footnote-2) |
+| kol&#x2011;input&#x2011;text     | `string`                       | `string \| undefined`                       | `string`                       | `string`                       | n/a                                        |
+| kol&#x2011;select                | `Stringified<W3CInputValue[]>` | `Stringified<W3CInputValue[]> \| undefined` | `Stringified<W3CInputValue[]>` | `Stringified<W3CInputValue[]>` | n/a                                        |
+| kol&#x2011;single&#x2011;select  | `string`                       | `string \| undefined`                       | `string`                       | `string`                       | [<sup>[3]</sup>](#user-content-footnote-3) |
+| kol&#x2011;textarea              | `string`                       | `string \| undefined`                       | `string`                       | `string`                       | n/a                                        |
+
+## Anmerkungen
 
 <sup name="footnote-1">[1]</sup> Siehe auch [#7125](https://github.com/public-ui/kolibri/issues/7125)  
 <sup name="footnote-2">[2]</sup> Unterschiedliche Types für `onInput` und `onChange`; Siehe
