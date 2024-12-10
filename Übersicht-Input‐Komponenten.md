@@ -1,3 +1,5 @@
+Native: https://stackblitz.com/edit/vitejs-vite-kuamr7xv
+
 | Komponente                       | `_value`                       | `getValue`                                  | `onInput`                      | `onChange`                     | Bemerkungen                                |
 |----------------------------------|--------------------------------|---------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
 | kol&#x2011;button                | `Stringified<StencilUnknown>`  | `Stringified<StencilUnknown> \| undefined`  | n/a                            | n/a                            | n/a                                        |
