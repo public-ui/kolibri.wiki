@@ -1,5 +1,11 @@
 ## Ist-Zustand
 
+Links:
+- https://www.w3.org/TR/2011/WD-html5-20110525/the-input-element.html
+- https://stackblitz.com/edit/vitejs-vite-kuamr7xv
+- https://www.w3.org/TR/2011/WD-html5-20110525/common-input-element-attributes.html#dom-input-valueasdate
+- https://www.w3.org/TR/2011/WD-html5-20110525/common-input-element-attributes.html#dom-input-valueasnumber
+
 | Komponente                       | `_value`                       | `getValue`                                  | `onInput`                      | `onChange`                     | Bemerkungen                                |
 |----------------------------------|--------------------------------|---------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
 | kol&#x2011;button                | `Stringified<StencilUnknown>`  | `Stringified<StencilUnknown> \| undefined`  | n/a                            | n/a                            | n/a                                        |
