@@ -1,5 +1,8 @@
 ## Ist-Zustand
 
+Tickets:
+- https://github.com/public-ui/kolibri/issues/7767
+
 Links:
 - https://www.w3.org/TR/2011/WD-html5-20110525/the-input-element.html
 - https://stackblitz.com/edit/vitejs-vite-kuamr7xv
