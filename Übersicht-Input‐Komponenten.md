@@ -32,8 +32,8 @@ Links:
 
 | Komponente                       | `_value`                       | `getValue`                                  | `onInput`                      | `onChange`                     | Bemerkungen                                |
 |----------------------------------|--------------------------------|---------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
-| kol&#x2011;button                | `Stringified<StencilUnknown>`  | `StencilUnknown`                            | n/a                            | n/a                            | n/a                                        |
-| kol&#x2011;button&#x2011;link    | `Stringified<StencilUnknown>`  | `StencilUnknown`                            | n/a                            | n/a                            | n/a                                        |
+| kol&#x2011;button                | `StencilUnknown`  | `StencilUnknown`                            | n/a                            | n/a                            | n/a                                        |
+| kol&#x2011;button&#x2011;link    |`StencilUnknown`  | `StencilUnknown`                              | n/a                            | n/a                            | n/a                                        |
 | kol&#x2011;combobox              | `string`                       | `string`                                    | `string`                       | `string`                       | Wenn leer, ist es ein leerer String        |
 | kol&#x2011;input&#x2011;checkbox | `Stringified<StencilUnknown>`  | `StencilUnknown`                            | `StencilUnknown`               | `StencilUnknown`               | n/a                                        |
 | kol&#x2011;input&#x2011;color    | `string`                       | `string`                                    | `string`                       | `string`                       | Standardwert #000 wird genommen, wenn leer |
