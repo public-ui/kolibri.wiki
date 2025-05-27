@@ -31,41 +31,41 @@ Links:
 ## Soll-Zustand
 
 | Komponente                    | `_value`         | `getValue`       | Default |
-| ----------------------------- | ---------------- | ---------------- | :-----: |
+| ----------------------------- | ---------------- | ---------------- | ------- |
 | kol&#x2011;button             | `StencilUnknown` | `StencilUnknown` | `null`  |
 | kol&#x2011;button&#x2011;link | `StencilUnknown` | `StencilUnknown` | `null`  |
 
-| Komponente                       | `_value`                             | `getValue`                           | `onInput`                            | `onChange`                           | Default                | Bemerkungen                                                        |
-| -------------------------------- | ------------------------------------ | ------------------------------------ | ------------------------------------ | ------------------------------------ | ---------------------- | ------------------------------------------------------------------ |
-| kol&#x2011;combobox              | `string`                             | `string`                             | `string`                             | `string`                             | `''`                   | Wenn leer, ist es ein leerer String                                |
-| kol&#x2011;input&#x2011;checkbox | `StencilUnknown`                     | `StencilUnknown`                     | `StencilUnknown`                     | `StencilUnknown`                     | `null`                 | Angehakt gibt den Value und und nicht angehakt gibt `null` zurück. |
-| kol&#x2011;input&#x2011;radio    | `StencilUnknown`                     | `StencilUnknown`                     | `StencilUnknown`                     | `StencilUnknown`                     | `null`                 | n/a                                                                |
-| kol&#x2011;select                | `StencilUnknown \| StencilUnknown[]` | `StencilUnknown \| StencilUnknown[]` | `StencilUnknown \| StencilUnknown[]` | `StencilUnknown \| StencilUnknown[]` | `StencilUnknown \| []` | n/a                                                                |
-| kol&#x2011;single&#x2011;select  | `StencilUnknown`                     | `StencilUnknown`                     | `StencilUnknown`                     | `StencilUnknown`                     | `null`                 | [<sup>[3]</sup>](#user-content-footnote-3)                         |
+| Komponente                       | `_value`                               | `getValue`                             | `onInput`                              | `onChange`                             | Default                  | Bemerkungen                                                        |
+| -------------------------------- | -------------------------------------- | -------------------------------------- | -------------------------------------- | -------------------------------------- | ------------------------ | ------------------------------------------------------------------ |
+| kol&#x2011;combobox              | `string`                               | `string`                               | `string`                               | `string`                               | `''`                     | Wenn leer, ist es ein leerer String                                |
+| kol&#x2011;input&#x2011;checkbox | `StencilUnknown`                       | `StencilUnknown`                       | `StencilUnknown`                       | `StencilUnknown`                       | `null`                   | Angehakt gibt den Value und und nicht angehakt gibt `null` zurück. |
+| kol&#x2011;input&#x2011;radio    | `StencilUnknown`                       | `StencilUnknown`                       | `StencilUnknown`                       | `StencilUnknown`                       | `null`                   | n/a                                                                |
+| kol&#x2011;select                | `StencilUnknown` \| `StencilUnknown[]` | `StencilUnknown` \| `StencilUnknown[]` | `StencilUnknown` \| `StencilUnknown[]` | `StencilUnknown` \| `StencilUnknown[]` | `StencilUnknown` \| `[]` | n/a                                                                |
+| kol&#x2011;single&#x2011;select  | `StencilUnknown`                       | `StencilUnknown`                       | `StencilUnknown`                       | `StencilUnknown`                       | `null`                   | n/a                                                                |
 
-| Komponente                     | `_value`              | `getValue`                   | `onInput`                    | `onChange`                   | Default | Bemerkungen                                                                          |
-| ------------------------------ | --------------------- | ---------------------------- | ---------------------------- | ---------------------------- | :-----: | ------------------------------------------------------------------------------------ |
-| kol&#x2011;input&#x2011;number | `NumberString` \| `number` | `number` \| `NumberString \| null` | `number` \| `NumberString \| null` | `number` \| `NumberString \| null` | `null`  | [<sup>[1]</sup>](#user-content-footnote-1)[<sup>[2]</sup>](#user-content-footnote-2) |
-| kol&#x2011;input&#x2011;range  | `NumberString` \| `number` | `number` \| `NumberString \| null` | `number` \| `NumberString \| null` | `number` \| `NumberString \| null` | `null`  | [<sup>[2]</sup>](#user-content-footnote-2)                                           |
+| Komponente                     | `_value`                   | `getValue`                           | `onInput`                            | `onChange`                           | Default |
+| ------------------------------ | -------------------------- | ------------------------------------ | ------------------------------------ | ------------------------------------ | ------- |
+| kol&#x2011;input&#x2011;number | `NumberString` \| `number` | `NumberString` \| `number` \| `null` | `NumberString` \| `number` \| `null` | `NumberString` \| `number` \| `null` | `null`  |
+| kol&#x2011;input&#x2011;range  | `NumberString` \| `number` | `NumberString` \| `number` \| `null` | `NumberString` \| `number` \| `null` | `NumberString` \| `number` \| `null` | `null`  |
 
-| Komponente                   | `_value`                  | `getValue`                | `onInput`                 | `onChange`                | Default | Bemerkungen |
-| ---------------------------- | ------------------------- | ------------------------- | ------------------------- | ------------------------- | ------- | ----------- |
-| kol&#x2011;input&#x2011;date | `Iso8601 \| Date \| null` | `Iso8601 \| Date \| null` | `Iso8601 \| Date \| null` | `Iso8601 \| Date \| null` | `null`  | n/a         |
+| Komponente                   | `_value`                      | `getValue`                    | `onInput`                     | `onChange`                    | Default |
+| ---------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ------- |
+| kol&#x2011;input&#x2011;date | `Iso8601` \| `Date` \| `null` | `Iso8601` \| `Date` \| `null` | `Iso8601` \| `Date` \| `null` | `Iso8601` \| `Date` \| `null` | `null`  |
 
-| Komponente                       | `_value` | `getValue` | `onInput` | `onChange` | Default | Bemerkungen |
-| -------------------------------- | -------- | ---------- | --------- | ---------- | ------- | ----------- |
-| kol&#x2011;input&#x2011;email    | `string` | `string`   | `string`  | `string`   | `''`    | n/a         |
-| kol&#x2011;input&#x2011;password | `string` | `string`   | `string`  | `string`   | `''`    | n/a         |
-| kol&#x2011;input&#x2011;text     | `string` | `string`   | `string`  | `string`   | `''`    | n/a         |
-| kol&#x2011;textarea              | `string` | `string`   | `string`  | `string`   | `''`    | n/a         |
+| Komponente                       | `_value` | `getValue` | `onInput` | `onChange` | Default |
+| -------------------------------- | -------- | ---------- | --------- | ---------- | ------- |
+| kol&#x2011;input&#x2011;email    | `string` | `string`   | `string`  | `string`   | `''`    |
+| kol&#x2011;input&#x2011;password | `string` | `string`   | `string`  | `string`   | `''`    |
+| kol&#x2011;input&#x2011;text     | `string` | `string`   | `string`  | `string`   | `''`    |
+| kol&#x2011;textarea              | `string` | `string`   | `string`  | `string`   | `''`    |
 
 | Komponente                    | `_value` | `getValue` | `onInput` | `onChange` | Default  | Bemerkungen                                  |
 | ----------------------------- | -------- | ---------- | --------- | ---------- | -------- | -------------------------------------------- |
 | kol&#x2011;input&#x2011;color | `string` | `string`   | `string`  | `string`   | `'#000'` | Standardwert `#000` wird genommen, wenn leer |
 
-| Komponente                   | `_value` | `getValue` | `onInput`  | `onChange` | Default    | Bemerkungen |
-| ---------------------------- | -------- | ---------- | ---------- | ---------- | ---------- | ----------- |
-| kol&#x2011;input&#x2011;file | n/a      | `FileList` | `FileList` | `FileList` | `FileList` | n/a         |
+| Komponente                   | `_value` | `getValue` | `onInput`  | `onChange` | Default    |
+| ---------------------------- | -------- | ---------- | ---------- | ---------- | ---------- |
+| kol&#x2011;input&#x2011;file | n/a      | `FileList` | `FileList` | `FileList` | `FileList` |
 
 ## Anmerkungen
 
