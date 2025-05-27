@@ -45,7 +45,7 @@ Links:
 
 | Komponente                     | `_value`              | `getValue`                   | `onInput`                    | `onChange`                   | Default | Bemerkungen                                                                          |
 | ------------------------------ | --------------------- | ---------------------------- | ---------------------------- | ---------------------------- | :-----: | ------------------------------------------------------------------------------------ |
-| kol&#x2011;input&#x2011;number | `NumberString` \| `number` | `number` \| `NumberString \| null` | `number` \| `NumberString \| null` | `number` \| `string \| null` | `null`  | [<sup>[1]</sup>](#user-content-footnote-1)[<sup>[2]</sup>](#user-content-footnote-2) |
+| kol&#x2011;input&#x2011;number | `NumberString` \| `number` | `number` \| `NumberString \| null` | `number` \| `NumberString \| null` | `number` \| `NumberString \| null` | `null`  | [<sup>[1]</sup>](#user-content-footnote-1)[<sup>[2]</sup>](#user-content-footnote-2) |
 | kol&#x2011;input&#x2011;range  | `NumberString` \| `number` | `number` \| `NumberString \| null` | `number` \| `NumberString \| null` | `number` \| `NumberString \| null` | `null`  | [<sup>[2]</sup>](#user-content-footnote-2)                                           |
 
 | Komponente                   | `_value`                  | `getValue`                | `onInput`                 | `onChange`                | Default | Bemerkungen |
