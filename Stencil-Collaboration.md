@@ -5,6 +5,12 @@ Main points
 1. keine eigenen Output-Targets mehr
 1. react 19
 1. ssr
+1. generic types - https://github.com/stenciljs/core/pull/3488
+
+Requirements
+
+- `v3` bleibt erstmal so
+- `v4` neustes Stencil und Output-Targets (BREAK CHANGE, wenn Tag-Name-Replacer verlieren)
 
 Steps
 
