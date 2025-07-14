@@ -14,9 +14,9 @@ Requirements
 
 Steps
 
-1. [KoliBri] Output-Targets auf Stencil-Default umstellen (Tag-Name-Replacer fehlt vorrübergehen)
-1. [KoliBri] Unser Mono-Repo soll ohne Tag-Name vollständig funktionieren
+1. [KoliBri] Output-Targets auf Stencil-Default umstellen (Tag-Name-Replacer fehlt vorrübergehen). Unser Mono-Repo soll ohne Tag-Name vollständig funktionieren
 1. [Stencil/KoliBri] Tag-Name-Replacer in Stencil integrieren
+1. [Stencil/KoliBri] Generic Types PR Konflikte und Funktion fixen
 
 SSR und React 19 könnte sich automatisch ergeben.
 
