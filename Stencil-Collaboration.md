@@ -1,4 +1,4 @@
-Main points
+Main points - https://github.com/public-ui/kolibri/issues/7888
 
 1. Stencil up2date `>2.40`
 1. Tag-Name-Replacer
@@ -14,9 +14,9 @@ Requirements
 
 Steps
 
-1. [KoliBri] Output-Targets auf Stencil-Default umstellen (Tag-Name-Replacer fehlt vorrübergehen). Unser Mono-Repo soll ohne Tag-Name vollständig funktionieren
-1. [Stencil/KoliBri] Tag-Name-Replacer in Stencil integrieren
-1. [Stencil/KoliBri] Generic Types PR Konflikte und Funktion fixen
+1. [KoliBri] Output-Targets auf Stencil-Default umstellen (Tag-Name-Replacer fehlt vorrübergehen). Unser Mono-Repo soll ohne Tag-Name vollständig funktionieren- Ticket https://github.com/public-ui/kolibri/issues/8021
+1. [Stencil/KoliBri] Tag-Name-Replacer in Stencil integrieren 
+1. [Stencil/KoliBri] Generic Types PR Konflikte und Funktion fixen - PR https://github.com/ionic-team/stencil/pull/3488
 
 SSR und React 19 könnte sich automatisch ergeben.
 
