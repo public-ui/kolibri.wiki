@@ -1,3 +1,21 @@
+Main points
+
+1. Stencil up2date `>2.40`
+1. Tag-Name-Replacer
+1. keine eigenen Output-Targets mehr
+1. react 19
+1. ssr
+
+Steps
+
+1. [KoliBri] Output-Targets auf Stencil-Default umstellen (Tag-Name-Replacer fehlt vorrübergehen)
+1. [KoliBri] Unser Mono-Repo soll ohne Tag-Name vollständig funktionieren
+1. [Stencil/KoliBri] Tag-Name-Replacer in Stencil integrieren
+
+SSR und React 19 könnte sich automatisch ergeben.
+
+---
+
 On this page we document our collaboration activities with StencilJs
 
 - [feat: add type parameters to class name](https://github.com/ionic-team/stencil/pull/3488)
