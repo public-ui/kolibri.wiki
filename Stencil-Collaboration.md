@@ -1,11 +1,10 @@
 Main points - https://github.com/public-ui/kolibri/issues/7888
 
-1. Stencil up2date `>2.40`
-1. Tag-Name-Replacer
-1. keine eigenen Output-Targets mehr
-1. react 19
-1. ssr
-1. generic types - https://github.com/stenciljs/core/pull/3488
+- [x] Stencil up2date `>2.40`
+- [ ] React 19
+- [ ] kein Output-Target-Fork (Adapter) mehr
+  - [ ] Tag-Name-Replacer
+- [ ] generic types - https://github.com/stenciljs/core/pull/3488 (@deleonio)
 
 Requirements
 
