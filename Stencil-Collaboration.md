@@ -1,7 +1,7 @@
 Main points - https://github.com/public-ui/kolibri/issues/7888
 
 - [x] Stencil up2date `>2.40`
-- [ ] React 19
+- [x] React 19
 - [ ] kein Output-Target-Fork (Adapter) mehr
   - [ ] Tag-Name-Replacer
 - [ ] generic types - https://github.com/stenciljs/core/pull/3488 (@deleonio)
@@ -17,7 +17,7 @@ Steps
 1. [Stencil/KoliBri] Tag-Name-Replacer in Stencil integrieren 
 1. [Stencil/KoliBri] Generic Types PR Konflikte und Funktion fixen - PR https://github.com/ionic-team/stencil/pull/3488
 
-SSR und React 19 könnte sich automatisch ergeben.
+- [ ] SSR und React 19 könnte sich automatisch ergeben.
 
 ---
 
