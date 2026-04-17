@@ -3,44 +3,46 @@
 ## Structure
 
 ### Components
+
 - every component has a style.scss with its basic definitions
   - component styles have to be wrapped in `@layer kol-component`
-  - styles.scss is importet in its corresponding shadow.tsx
+  - styles.scss is imported in its corresponding shadow.tsx
 - components that are part of other components have their styles in the @shared folder
   - here no layer is used, just plain `@mixin componentName`
-  - in this cases the component file (e.g. alert/style.scss) just includes the mixin (e.g. _alert.scss)
-  - every component has to `@include` the styles of every containing component (e.g. icon has to be included in buttons, paging, etc.)
+  - in these cases the component file (e.g. alert/style.scss) just includes the mixin (e.g. \_alert.scss)
+  - every component has to include the styles of every component it contains (e.g. icon has to be included in buttons, paging, etc.)
 - the following styles are prohibited in the component package:
   - margin
   - padding
   - gap
   - opacity
   - color (with the exception of black & white)
-- generally speaking use block display types on the top layer of components (e.g. kol-card uses grid not inline-grid) so it uses the whole given width of its wrapper and the teams can control the width of the components 
+- generally speaking use block display types on the top layer of components (e.g. kol-card uses grid not inline-grid) so it uses the whole given width of its wrapper and the teams can control the width of the components
 
 ### Themes
+
 - every (needed) component has a file with its name (e.g. alert.scss) in /src/components
   - component styles have to be wrapped in `@layer kol-theme-component`
   - all styles are imported in /src/components/index.ts
 - components that are part of other components have their styles in the @shared folder
   - here no layer is used, just plain `@mixin componentName`
-  - in this cases the component file (e.g. alert.scss) just includes the mixin (e.g. _alert.scss)
-  - every component has to @include the styles of every containing component (e.g. icon has to be included in buttons, paging, etc.)
-- all styles are allowed  
+  - in these cases the component file (e.g. alert.scss) just includes the mixin (e.g. \_alert.scss)
+  - every component has to include the styles of every component it contains (e.g. icon has to be included in buttons, paging, etc.)
+- all styles are allowed
 
 ## Units
 
 - Generally 'rem' is used
 - Exceptions:
-    - `px` for: `border-width`, `border-radius`, `box-shadow`, `outline-width` (these do not scale well, and don't need to)
-    - `px` for media-queries
-    - Relative units (`%`, `vw`, etc.) can be used where they make sense (e.g. layout)
-    - For line-heights, unit-less values are used (e.g. `1`, `1.2`)
+  - `px` for: `border-width`, `border-radius`, `box-shadow`, `outline-width` (these do not scale well, and don't need to)
+  - `px` for media-queries
+  - Relative units (`%`, `vw`, etc.) can be used where they make sense (e.g. layout)
+  - For line-heights, unit-less values are used (e.g. `1`, `1.2`)
 
 When defining `rem` values within KoliBri, always use the provided Sass function:
 
 ```
-@import '@shared/mixins';
+@use '@shared/mixins' as *;
 font-size: to-rem(16);
 ```
 
@@ -57,7 +59,6 @@ html {
 
 [Background reading and code samples](https://github.com/public-ui/kolibri/issues/5517#issuecomment-1936385755)
 
-
 ## BEM
 
 For CSS Selectors, we follow the [BEM pattern](https://getbem.com/introduction/).
@@ -66,59 +67,63 @@ When writing stylesheets, always follow the order: **Block, Elements, Modifiers*
 
 ```scss
 .kol-mycomponent {
-  &--primary {}
+	&--primary {
+	}
 
-  &--card {}
+	&--card {
+	}
 
-  &__close-button {
-    &--hidden-label {}
-  }
+	&__close-button {
+		&--hidden-label {
+		}
+	}
 }
 ```
 
-When you need to combine modifiers, there are two approaches.  
-In the following example, we wan't a different styling for the _Close-Button-Element_ when the component itself has the _card_-Modifier:
+When you need to combine modifiers, please use CSS properties.  
+In the following example, we want a different styling for the _Close-Button-Element_ when the component itself has the _card_-Modifier:
 
-Approach 1 - Use CSS Custom Properties (✨ Preferred):
+CSS Custom Properties (✨ Preferred):
 
 ```scss
 .kol-mycomponent {
-  --button-color: black;
+	--button-color: black;
 
-  &--card {
-    --button-color: lightgray;
-  }
+	&--card {
+		--button-color: lightgray;
+	}
 
-  &__close-button {
-    color: var(--button-color);
-  }
+	&__close-button {
+		color: var(--button-color);
+	}
 }
-
 ```
 
-Approach 2 - Combine selectors:
+Avoid - @at-root to combine selectors:
+Negative example (⛔️ Avoid!):
 
 ```scss
 .kol-mycomponent {
-  $root: &;
-  
-  &__close-button {
-    @at-root #{$root}--card & {
-      align-self: flex-end;
-    }
-  }
+	$root: &;
+
+	&__close-button {
+		@at-root #{$root}--card & {
+			align-self: flex-end;
+		}
+	}
 }
 ```
 
 Avoid deep nesting and stick to the order (Block, Elements, Modifiers) where possible.  
 Negative example (⛔️ Avoid!):
+
 ```scss
 .kol-mycomponent {
-  &--card {
-    .kol-mycomponent__close-button {
-        align-self: flex-end;
-      }
-  }
+	&--card {
+		.kol-mycomponent__close-button {
+			align-self: flex-end;
+		}
+	}
 }
 ```
 
@@ -128,4 +133,3 @@ Global utility classes such as `visually-hidden` may be used and don't need to f
 
 > [!TIP]
 > Use the [Sass Playground](https://sass-lang.com/playground/) to fiddle with tricky SCSS-Selectors.
-
